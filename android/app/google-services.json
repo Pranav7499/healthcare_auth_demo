@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "695274445514",
+    "firebase_url": "https://healthcare-plus-6074c-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "healthcare-plus-6074c",
+    "storage_bucket": "healthcare-plus-6074c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:695274445514:android:496cbf5f4af39ef609f233",
+        "android_client_info": {
+          "package_name": "com.example.healthcare_auth_demo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC2HSSfHwBAXKZH7-z7V0xVZS-DO5wNjOI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
